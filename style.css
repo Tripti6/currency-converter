@@ -1,0 +1,91 @@
+body {
+    min-height: 100vh;
+    background: #18ffff url("global-currency-background_115579-405.avif") no-repeat center / cover;
+    background-attachment: fixed;
+}
+
+/* Main Heading */
+.heading {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 3.7rem;
+    font-weight: 700;
+    color: antiquewhite;
+    text-align: center;
+    margin: 40px auto 25px;
+}
+
+/* Divider */
+hr {
+    width: 42%;
+    height: 2px;
+    background-color: #000;
+    border: none;
+    margin: 0 auto 55px;
+}
+
+/* Main Converter Box */
+.main {
+    width: 50vw;
+    margin: auto;
+    padding: 32px;
+    border-radius: 6px;
+    background: rgba(0, 0, 0, 0.55);
+    color: #ffffff;
+}
+
+/* Labels */
+label {
+    font-size: 1.25rem;
+}
+
+/* Buttons */
+.btn {
+    width: 200px;
+}
+
+/* Result Section */
+#finalAmount {
+    display: none;
+    margin: 50px auto;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#finalAmount h2 {
+    font-size: 3.2rem;
+    color: antiquewhite;
+    font-weight: 600;
+}
+
+/* Converted Value */
+.finalValue {
+    font-family: 'Amiri', serif;
+    color: antiquewhite;
+}
+
+/* Tablet View */
+@media screen and (max-width: 768px) {
+    hr {
+        width: 65%;
+    }
+
+    .main {
+        width: 95%;
+    }
+}
+
+/* Mobile View */
+@media screen and (max-width: 400px) {
+    .heading {
+        font-size: 3.2rem;
+    }
+
+    hr {
+        width: 75%;
+    }
+
+    #finalAmount h2,
+    .finalValue {
+        font-size: 2.5rem;
+    }
+}
